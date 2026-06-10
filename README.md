@@ -25,12 +25,12 @@ The analysis reveals a severe **58% overall supply-demand gap** driven entirely 
 1. The Morning Rush: High Driver Cancellations (City ➔ Airport)
 During morning peak hours (**5 AM - 10 AM**), there is a massive spike in requests from the City to the Airport. However, a significant portion of these trips are cancelled by drivers, likely due to the prospect of long wait times or an empty return trip from the airport back to the city.
 
-![TripStatusDistribution](output_51_0.png)
+<img src="visualizations/output_51_0.png" width="40%">
 
 2. The Evening Rush: Severe Vehicle Shortage (Airport ➔ City)
 During evening peak hours (**5 PM - 10 PM**), flight arrivals cause a massive surge in demand from the Airport to the City. Here, the primary issue is **"No Cars Available"** as there are simply not enough drivers stationed at or heading to the airport hub to fulfill the influx of incoming flights.
 
-![output_58_0](visualizations/evening_rush.png)
+<img src="visualizations/output_58_0.png" width="40%">
 
 ---
 
